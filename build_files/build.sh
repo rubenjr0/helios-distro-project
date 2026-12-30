@@ -18,4 +18,3 @@ rm -rf /var/cache/dnf/*
 ### Enable services
 systemctl disable display-manager && systemctl enable cosmic-greeter.service -f
 systemctl enable podman.socket
-systemctl --global enable sunshine.service
